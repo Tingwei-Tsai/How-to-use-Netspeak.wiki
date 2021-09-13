@@ -17,7 +17,10 @@ If you want to find a missing word, use a question mark **?** in your query.
 ### Task2: How to find many words <br/>
 ***
 
-If you want to find many words, use a **+** or  **...** in your query.
+If you want to find many words, use a "**+**" or 
+![](https://github.com/Tingwei-Tsai/How-to-use-Netspeak/blob/main/images/%E8%9E%A2%E5%B9%95%E5%BF%AB%E7%85%A7%202021-09-13%20%E4%B8%8B%E5%8D%884.44.17.png) <br/>
+or  a "**...**" in your query. <br/>
+![](https://github.com/Tingwei-Tsai/How-to-use-Netspeak/blob/main/images/%E8%9E%A2%E5%B9%95%E5%BF%AB%E7%85%A7%202021-09-13%20%E4%B8%8B%E5%8D%884.44.38.png)
 ### Task3: How to compare options <br/>
 ***
 
