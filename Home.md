@@ -10,12 +10,14 @@ Netspeak is an online search engine designed to help users find the correct word
 ## How to query phrases on Netspeak? <br/>
 ***
 ### Task1: How to find one word <br/>
-*** If you want to find a missing word of a clause, use a question mark **?** in your query to search for a missing word. <br/>
+***
+If you want to find a missing word, use a question mark **?** in your query.
 ![](https://github.com/Tingwei-Tsai/How-to-use-Netspeak/blob/main/images/%E8%9E%A2%E5%B9%95%E5%BF%AB%E7%85%A7%202021-09-09%20%E4%B8%8A%E5%8D%888.39.31.png)
  
 ### Task2: How to find many words <br/>
 ***
 
+If you want to find many words, use a **+** or  **...** in your query.
 ### Task3: How to compare options <br/>
 ***
 
